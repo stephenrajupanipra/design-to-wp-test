@@ -1,0 +1,124 @@
+/* Global */
+body {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #000000;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+
+/* Typography */
+h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 60px;
+    font-weight: 500;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+p {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    transition: all 0.3s ease-in-out;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Components */
+.btn {
+    display: inline-block;
+    padding: 20px 35px;
+    border-radius: 14px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover,
+.btn:focus {
+    text-decoration: none;
+}
+
+.btn-primary {
+    border: 1px solid #000000;
+    background-color: #000000;
+    color: #ffffff;
+
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    border: 1px solid #B9FF66;
+    background-color: #B9FF66;
+    color: #000000;
+
+}
+
+.btn-header {
+    border: 1px solid #000000;
+    background-color: transparent;
+    color: #000000;
+}
+
+.btn-header:hover,
+.btn-header:focus {
+    border: 1px solid #000000;
+    background-color: #000000;
+    color: #fff;
+}
+
+
+.holder {
+    height: 50px;
+    width: 100%;
+    background-color: #000000;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Header */
+.header {
+    padding: 60px 0;
+}
+
+.header-menu li {
+    margin-right: 40px;
+}
+
+.header-menu li a {
+    color: #000000;
+}
+
+/* Hero */
+.hero {
+    padding: 0 0 60px;
+}
+
+/* Client Logos */
+.client-logo-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.client-logo-list ul li {
+    display: inline-block;
+}
